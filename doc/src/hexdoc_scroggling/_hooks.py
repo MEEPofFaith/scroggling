@@ -36,7 +36,7 @@ class ScrogglingModPlugin(ModPluginWithBook):
     @property
     @override
     def mod_version(self) -> str:
-        return f"{MOD_VERSION}+{MINECRAFT_VERSION}"
+        return GRADLE_VERSION
 
     @property
     @override
