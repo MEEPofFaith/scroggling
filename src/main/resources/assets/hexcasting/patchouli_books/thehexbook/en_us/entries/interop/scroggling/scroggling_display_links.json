@@ -14,7 +14,7 @@
     {
       "type": "patchouli:spotlight",
       "title": "hexcasting.entry.impetus",
-      "item": "hexcasting:impetus_rightclick",
+      "item": "hexcasting:impetus/rightclick",
       "text": "scroggling.pages.display_links.impeti"
     },
     {
