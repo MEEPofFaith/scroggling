@@ -3,11 +3,11 @@ book = "hexcasting:thehexbook"
 
 resource_dirs = [  # top takes priority
     "resources",
+    { modid="hexcasting" },
     "{$_project.src}/main/resources",
     "{$_project.src}/generated/resources",
     { modid="ioticblocks" },
     { modid="moreiotas" },
-    { modid="hexcasting" },
     { modid="minecraft" },
     { modid="hexdoc" }
 ]
