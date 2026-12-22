@@ -10,7 +10,8 @@
     "MixinIWrenchable"
   ],
   "client": [
-    "MixinGuiSpellcasting"
+    "MixinGuiSpellcasting",
+    "MixinRegistrateLangProvider"
   ],
   "injectors": {
     "defaultRequire": 1
