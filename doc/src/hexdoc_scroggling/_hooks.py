@@ -36,7 +36,7 @@ class ScrogglingModPlugin(ModPluginWithBook):
     @property
     @override
     def mod_version(self) -> str:
-        return f"{GRADLE_VERSION}+{MINECRAFT_VERSION}"
+        return f"{MOD_VERSION}+{MINECRAFT_VERSION}"
 
     @property
     @override
@@ -51,7 +51,7 @@ class ScrogglingModPlugin(ModPluginWithBook):
         from ._export import generated
 
         return generated
-    
+
     @override
     def jinja_template_root(self) -> tuple[Package, str]:
         return hexdoc_scroggling, "_templates"

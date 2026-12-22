@@ -1,14 +1,14 @@
 {
-	"format_version": "26.3",
+	"format_version": "1.9.0",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"2": "create:flap_display_front",
-		"3": "create:dark_metal_block",
-		"4": "create:flap_display_side",
-		"5": "create:flap_display_top",
-		"6": "create:flap_display_inside",
-		"particle": "create:flap_display_front",
-		"1_2": "create:cogwheel"
+		"2": "create:block/flap_display_front",
+		"3": "create:block/dark_metal_block",
+		"4": "create:block/flap_display_side",
+		"5": "create:block/flap_display_top",
+		"6": "create:block/flap_display_inside",
+		"particle": "create:block/flap_display_front",
+		"1_2": "create:block/cogwheel"
 	},
 	"elements": [
 		{
