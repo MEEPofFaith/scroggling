@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+      <title>Scroggling Book</title>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <meta name="description" content="Hex Casting-Create interop" />
+      <meta name="author" content="MEEPofFaith" />
+        <link rel="None" type="image/ico" href="favicon.ico" />
+        <link rel="icon" type="image/png" href="favicon-16x16.png" />
+        <link rel="icon" type="image/png" href="favicon-32x32.png" />
+        <link rel="icon" type="image/png" href="favicon-64x64.png" />
+        <link rel="icon" type="image/png" href="favicon-96x96.png" />
+        <link rel="icon" type="image/png" href="favicon-180x180.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-57x57.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-60x60.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-72x72.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-76x76.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-114x114.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-120x120.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-144x144.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-152x152.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-167x167.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-180x180.png" />
+        <link rel="None" type="image/png" href="mstile-70x70.png" />
+        <link rel="None" type="image/png" href="mstile-270x270.png" />
+        <link rel="None" type="image/png" href="mstile-310x310.png" />
+        <link rel="None" type="image/png" href="mstile-310x150.png" />
+        <link rel="shortcut icon" type="image/png" href="favicon-196x196.png" />
+      <link rel="mask-icon" href="https://raw.githubusercontent.com/hexdoc-dev/hexdoc/main/media/safari-pinned-tab.svg" color="#332233">
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Scroggling Book" />
+<meta property="og:image" content="https://meepoffaith.github.io/scroggling/v/0.1.1.1.20.1+1.20.1/1.0/en_us/icon.png" />
+<meta property="og:url" content="https://meepoffaith.github.io/scroggling/v/0.1.1.1.20.1+1.20.1/1.0/en_us" />
+<meta property="og:description" content="Hex Casting-Create interop" />
+<meta property="og:site_name" content="Scroggling (0.1.1.1.20.1+1.20.1)" />
+      <script src="https://code.jquery.com/jquery-1.12.4.min.js"
+      integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css"
+        integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js"
+        integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
+      <link rel="stylesheet" href="index.css">
+      <link rel="stylesheet" href="textures.css">
+      <noscript>
+        <style>
+          /* for accessibility */
+          .spoilered {
+            filter: none !important;
+          }
+        </style>
+      </noscript>
+        <script type="module" src="index.js"></script>
+  <script type="module" src="hexcasting.js"></script>
+  <script type="module" src="hexcasting_render.js"></script>
+  </head>
+  <body>
+<nav class="navbar navbar-default navbar-static-top">
+  <div class="container">
+    <div class="navbar-header">
+      <button
+        type="button"
+        class="navbar-toggle collapsed"
+        data-toggle="collapse"
+        data-target="#navbar-collapse"
+        aria-expanded="false"
+      >
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="../../../..">Scroggling Book</a>
+    </div>
+    <div class="collapse navbar-collapse" id="navbar-collapse">
+      <ul class="nav navbar-nav navbar-right">
+            <li>
+    <a
+      href="https://github.com/MEEPofFaith/scroggling/tree/914ef7ae43a9dc6298ce7915faa151994dee972e"
+        target="_blank"
+      class="navbar-link"
+      role="button"
+      aria-haspopup="true"
+      aria-expanded="false"
+    >GitHub <i class="bi bi-box-arrow-up-right external-link-icon"></i></a>
+  </li>
+        <li class="dropdown">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >0.1.1.1.20.1+1.20.1 <span class="caret"></span></a>
+          <ul class="dropdown-menu" id="version-dropdown"></ul>
+        </li>
+        <li class="dropdown">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >English (United States) <span class="caret"></span></a>
+          <ul class="dropdown-menu dropdown-menu-left" id="lang-dropdown"></ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container" style="margin-top: 3em;">
+  <blockquote>
+      <h1><p>This is the online version of the Scroggling documentation.</p></h1>
+      <p><strong>Entries which are blurred are spoilers</strong>. Click to reveal them, but be aware that they may spoil endgame progression. Alternatively, click <a href="?nospoiler">here</a> to get a version with all spoilers showing.</p>
+      <span id="old-version-notice" class="hidden">
+        <br />
+        <p><i>The past is a foreign country; they do things differently there.</i></p>
+      </span>
+  </blockquote>
+</div>
+<div class="container">
+<div id="table-of-contents"></div>
+<nav class="toc-container">
+  <h2 class="page-header">
+    Table of <span class="nobr">Contents<a
+      href="javascript:void(0)"
+      class="permalink toggle-link small"
+      data-target="toc-category"
+      title="Toggle all"
+    ><i class="bi bi-list-nested"></i></a><a
+    href="#table-of-contents"
+    class="permalink small toc-permalink"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></span>
+  </h2>
+    <details class="toc-category">
+      <summary><a href="#interop/scroggling" class="toc-elem "><img
+      title="Hexgineer's Wrench"
+      alt="Hexgineer&#39;s Wrench"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/doc/resources/assets/scroggling/textures/item/staff_wrench.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    > Scroggling</a></summary>
+      <ul>
+          <li><a href="#interop/scroggling/scroggling_equipment" class="toc-elem "><img
+      title="Hexgineer's Wrench"
+      alt="Hexgineer&#39;s Wrench"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/doc/resources/assets/scroggling/textures/item/staff_wrench.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    > Equipment</a></li>
+          <li><a href="#interop/scroggling/scroggling_relay" class="toc-elem "><img
+      title="Hexgineer's Goggles"
+      alt="Hexgineer&#39;s Goggles"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/src/main/resources/assets/scroggling/textures/item/lens_goggles.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    > Display Relays</a></li>
+          <li><a href="#interop/scroggling/scroggling_display_links" class="toc-elem "><img
+      title="item.create.display_link"
+      alt="item.create.display_link"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/doc/resources/assets/create/textures/block/display_link.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    > Display Link Sources</a></li>
+          <li><a href="#interop/scroggling/scroggling_display_modification" class="toc-elem "><img
+      title="item.create.display_board"
+      alt="item.create.display_board"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/doc/resources/assets/create/textures/block/display_board.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    > Modifying Displays</a></li>
+      </ul>
+    </details>
+</nav>
+  <main class="book-body">
+<section id="interop/scroggling">
+    <h2 class="category-title page-header">
+    <img
+      title="Hexgineer's Wrench"
+      alt="Hexgineer&#39;s Wrench"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/doc/resources/assets/scroggling/textures/item/staff_wrench.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >Scroggling<a
+    href="#table-of-contents"
+    class="permalink small"
+    title="Jump to top"
+  ><i class="bi bi-box-arrow-up"></i></a><a
+    href="#interop/scroggling"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h2>
+    <p>Compatibility with Create.</p>
+<div id="interop/scroggling/scroggling_equipment" class="entry">
+    <h3 class="entry-title page-header">
+    <img
+      title="Hexgineer's Wrench"
+      alt="Hexgineer&#39;s Wrench"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/doc/resources/assets/scroggling/textures/item/staff_wrench.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >Equipment<a
+    href="#table-of-contents"
+    class="permalink small"
+    title="Jump to top"
+  ><i class="bi bi-box-arrow-up"></i></a><a
+    href="#interop/scroggling/scroggling_equipment"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h3>
+  <details class="details-collapsible recipe-details">
+      <summary class="collapse-details">
+    <span class="collapse-recipe-show">Click to show recipes</span>
+    <span class="collapse-recipe-hide">Click to hide recipes</span>
+  </summary>
+    <div class="crafting-tables">
+<div>
+    <h5>Hexgineer&#39;s Goggles</h5>
+    <div class="crafting-table">
+        <img
+      title="Crafting Table"
+      alt="Crafting Table"
+      src="https://raw.githubusercontent.com/hexdoc-dev/hexdoc/e37c5d449995dd1f84b43079b91dfcca78a6fdde/src/hexdoc/_export/resources/assets/minecraft/textures/gui/hexdoc/crafting_table.png"
+      class="texture pixelated"
+    >
+  <div class="crafting-table-grid">
+        <div></div>        <div class="texture item-texture multi-textures cycle-textures">
+                <img
+      title="Tag: String"
+      alt="Tag: String"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAC4jAAAuIwF4pT92AAAANUlEQVQ4y2NgGJRAXV39v7q6+n9cfGTARKllFBvAiOxMUjTevHmTkSouGPhAHA0DWnmBrgAANLIZgSXEQxIAAAAASUVORK5CYII="
+      loading="lazy"
+      class="item-texture multi-texture-active texture pixelated"
+    >
+        </div>
+        <div></div>        <div class="texture item-texture multi-textures cycle-textures">
+                <img
+      title="Scrying Lens"
+      alt="Scrying Lens"
+      src="https://raw.githubusercontent.com/FallingColors/HexMod/48eb60029b3d3399e0a7d78b7fe209ef58bb6ccb/Common/src/main/resources/assets/hexcasting/textures/item/lens.png"
+      loading="lazy"
+      class="item-texture multi-texture-active texture pixelated"
+    >
+        </div>
+        <div class="texture item-texture multi-textures cycle-textures">
+                <img
+      title="Tag: Gold Plates"
+      alt="Tag: Gold Plates"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAC4jAAAuIwF4pT92AAAANUlEQVQ4y2NgGJRAXV39v7q6+n9cfGTARKllFBvAiOxMUjTevHmTkSouGPhAHA0DWnmBrgAANLIZgSXEQxIAAAAASUVORK5CYII="
+      loading="lazy"
+      class="item-texture multi-texture-active texture pixelated"
+    >
+        </div>
+        <div class="texture item-texture multi-textures cycle-textures">
+                <img
+      title="Scrying Lens"
+      alt="Scrying Lens"
+      src="https://raw.githubusercontent.com/FallingColors/HexMod/48eb60029b3d3399e0a7d78b7fe209ef58bb6ccb/Common/src/main/resources/assets/hexcasting/textures/item/lens.png"
+      loading="lazy"
+      class="item-texture multi-texture-active texture pixelated"
+    >
+        </div>
+        <div class="texture item-texture multi-textures cycle-textures">
+                <img
+      title="Blank Slate"
+      alt="Blank Slate"
+      src="https://raw.githubusercontent.com/FallingColors/HexMod/48eb60029b3d3399e0a7d78b7fe209ef58bb6ccb/Common/src/main/resources/assets/hexcasting/textures/item/slate_blank.png"
+      loading="lazy"
+      class="item-texture multi-texture-active texture pixelated"
+    >
+        </div>
+        <div></div>        <div class="texture item-texture multi-textures cycle-textures">
+                <img
+      title="Blank Slate"
+      alt="Blank Slate"
+      src="https://raw.githubusercontent.com/FallingColors/HexMod/48eb60029b3d3399e0a7d78b7fe209ef58bb6ccb/Common/src/main/resources/assets/hexcasting/textures/item/slate_blank.png"
+      loading="lazy"
+      class="item-texture multi-texture-active texture pixelated"
+    >
+        </div>
+  </div>
+  <div class="crafting-table-result recipe-item-slot">
+    <img
+      title="Hexgineer's Goggles"
+      alt="Hexgineer&#39;s Goggles"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/src/main/resources/assets/scroggling/textures/item/lens_goggles.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >
+  </div>
+    </div>
+</div>    </div>
+  </details>
+      <p>A pair of engineering goggles crafted using two <a href="https://hexcasting.hexxy.media/v/0.11.4/1.0/en_us#items/lens"><span style="color: #8d6acc">scrying lenses</span></a> framed in slate instead of plain glass.</p><p>Displays the hover info of both the goggles and the <a href="https://hexcasting.hexxy.media/v/0.11.4/1.0/en_us#items/lens"><span style="color: #8d6acc">scrying lenses</span></a>, and grants the grid size increase of the lens.</p>
+<br />
+  <details class="details-collapsible recipe-details">
+      <summary class="collapse-details">
+    <span class="collapse-recipe-show">Click to show recipes</span>
+    <span class="collapse-recipe-hide">Click to hide recipes</span>
+  </summary>
+    <div class="crafting-tables">
+<div>
+    <h5>Hexgineer&#39;s Wrench</h5>
+    <div class="crafting-table">
+        <img
+      title="Crafting Table"
+      alt="Crafting Table"
+      src="https://raw.githubusercontent.com/hexdoc-dev/hexdoc/e37c5d449995dd1f84b43079b91dfcca78a6fdde/src/hexdoc/_export/resources/assets/minecraft/textures/gui/hexdoc/crafting_table.png"
+      class="texture pixelated"
+    >
+  <div class="crafting-table-grid">
+        <div></div>        <div class="texture item-texture multi-textures cycle-textures">
+                <img
+      title="Charged Amethyst"
+      alt="Charged Amethyst"
+      src="https://raw.githubusercontent.com/FallingColors/HexMod/48eb60029b3d3399e0a7d78b7fe209ef58bb6ccb/Common/src/main/resources/assets/hexcasting/textures/item/charged_amethyst.png"
+      loading="lazy"
+      class="item-texture multi-texture-active texture pixelated"
+    >
+        </div>
+        <div class="texture item-texture multi-textures cycle-textures">
+                <img
+      title="item.create.wrench"
+      alt="item.create.wrench"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/doc/resources/assets/create/textures/item/wrench.png"
+      loading="lazy"
+      class="item-texture multi-texture-active texture pixelated"
+    >
+        </div>
+        <div></div>        <div class="texture item-texture multi-textures cycle-textures">
+                <img
+      title="Block of Slate"
+      alt="Block of Slate"
+      src="https://hexcasting.hexxy.media/v/0.11.4/1.0/assets/hexcasting/textures/block/slate_block.png"
+      loading="lazy"
+      class="item-texture multi-texture-active texture "
+    >
+        </div>
+        <div class="texture item-texture multi-textures cycle-textures">
+                <img
+      title="Charged Amethyst"
+      alt="Charged Amethyst"
+      src="https://raw.githubusercontent.com/FallingColors/HexMod/48eb60029b3d3399e0a7d78b7fe209ef58bb6ccb/Common/src/main/resources/assets/hexcasting/textures/item/charged_amethyst.png"
+      loading="lazy"
+      class="item-texture multi-texture-active texture pixelated"
+    >
+        </div>
+        <div class="texture item-texture multi-textures cycle-textures">
+                <img
+      title="Block of Slate"
+      alt="Block of Slate"
+      src="https://hexcasting.hexxy.media/v/0.11.4/1.0/assets/hexcasting/textures/block/slate_block.png"
+      loading="lazy"
+      class="item-texture multi-texture-active texture "
+    >
+        </div>
+        <div></div>        <div></div>  </div>
+  <div class="crafting-table-result recipe-item-slot">
+    <img
+      title="Hexgineer's Wrench"
+      alt="Hexgineer&#39;s Wrench"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/doc/resources/assets/scroggling/textures/item/staff_wrench.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >
+  </div>
+    </div>
+</div>    </div>
+  </details>
+      <p>A dual-purpose tool. Functions as both a wrench and a staff.</p>
+<br />
+</div>
+<div id="interop/scroggling/scroggling_relay" class="entry">
+    <h3 class="entry-title page-header">
+    <img
+      title="Hexgineer's Goggles"
+      alt="Hexgineer&#39;s Goggles"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/src/main/resources/assets/scroggling/textures/item/lens_goggles.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >Display Relays<a
+    href="#table-of-contents"
+    class="permalink small"
+    title="Jump to top"
+  ><i class="bi bi-box-arrow-up"></i></a><a
+    href="#interop/scroggling/scroggling_relay"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h3>
+  <div id="interop/scroggling/scroggling_relay@scroggling:conjure_relay" class="">
+<h4 class="pattern-title">Conjure Display Relay (vec, vec →)<a
+    href="#interop/scroggling/scroggling_relay@scroggling:conjure_relay"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h4>
+  <details class="details-collapsible">
+    <summary class="collapse-details collapse-spell"></summary>
+    <div class="dropdown spell-settings-dropdown">
+      <span
+        href=""
+        class="dropdown-toggle spell-settings-toggle"
+        data-toggle="dropdown"
+        role="button"
+        aria-haspopup="true"
+        aria-expanded="false"
+      >
+        <i class="bi bi-gear-fill"></i>
+      </span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >Renders</a>
+          <ul class="dropdown-menu dropdown-menu-left render-dropdowns"></ul>
+        </li>
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >Palettes</a>
+          <ul class="dropdown-menu dropdown-menu-left palette-dropdowns"></ul>
+        </li>
+      </ul>
+    </div>
+      <canvas
+        class="spell-viz"
+        width="216"
+        height="216"
+        data-string="qqadwewdwe"
+        data-start="north_east"
+        data-per-world="False"
+      >Your browser does not support visualizing patterns. Pattern code: qqadwewdwe</canvas>
+  </details>
+      <p>Conjure a block of amethyst framed in brass at the first position. Display links placed on this block will read from block at the second position. Costs about one <a href="https://hexcasting.hexxy.media/v/0.11.4/1.0/en_us#items/amethyst"><span style="color: #b0b">Amethyst Shard</span></a>.</p>
+  </div>
+<br />
+    <p>If there is already a display relay at that position, its target is updated and the cost is instead negligible.</p>
+<br />
+</div>
+<div id="interop/scroggling/scroggling_display_links" class="entry">
+    <h3 class="entry-title page-header">
+    <img
+      title="item.create.display_link"
+      alt="item.create.display_link"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/doc/resources/assets/create/textures/block/display_link.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >Display Link Sources<a
+    href="#table-of-contents"
+    class="permalink small"
+    title="Jump to top"
+  ><i class="bi bi-box-arrow-up"></i></a><a
+    href="#interop/scroggling/scroggling_display_links"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h3>
+  <h4 class="spotlight-title page-header">Display Link Sources</h4>
+  <div class="spotlight">
+    <img
+      alt="Spotlight inventory slot"
+      src="https://raw.githubusercontent.com/hexdoc-dev/hexdoc/e37c5d449995dd1f84b43079b91dfcca78a6fdde/src/hexdoc/_export/resources/assets/hexdoc/textures/gui/spotlight.png"
+    >
+    <img
+      title="item.create.display_link"
+      alt="item.create.display_link"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/doc/resources/assets/create/textures/block/display_link.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >
+  </div>
+      <p>Many Hex-related blocks can now be read by display links.</p>
+<br />
+  <h4 class="spotlight-title page-header">Impeti</h4>
+  <div class="spotlight">
+    <img
+      alt="Spotlight inventory slot"
+      src="https://raw.githubusercontent.com/hexdoc-dev/hexdoc/e37c5d449995dd1f84b43079b91dfcca78a6fdde/src/hexdoc/_export/resources/assets/hexdoc/textures/gui/spotlight.png"
+    >
+    <img
+      title="Toolsmith Impetus"
+      alt="Toolsmith Impetus"
+      src="https://hexcasting.hexxy.media/v/0.11.4/1.0/assets/hexcasting/textures/block/circle/impetus/rightclick/lit_east.png"
+      loading="lazy"
+      class="item-texture  texture "
+    >
+  </div>
+      <p>Display links can now read an impetus&#39;</p><p class="fake-li " style="--level: 1;">Stored Media</p><p class="fake-li " style="--level: 1;">Display Message (Mishap / <a href="https://hexcasting.hexxy.media/v/0.11.4/1.0/en_us#patterns/basics@hexcasting:print"><span style="color: #fc77be">Reveal</span></a>)</p><p class="fake-li " style="--level: 1;">Current Stack</p>
+<br />
+  <h4>Iotic Blocks</h4>
+    <p>Blocks that can be read using <a href="https://ioticblocks.hexxy.media/v/1.0.2+1.20.1/1.1/en_us#patterns/readwrite_blocks@hexcasting:read/entity">Chronicler&#39;s Purification</a> can now be read by display links.</p><p>(If it can&#39;t, add to the list in config. I&#39;ll PR a proper block tag into IoticBlocks at some point.)</p>
+<br />
+</div>
+<div id="interop/scroggling/scroggling_display_modification" class="entry">
+    <h3 class="entry-title page-header">
+    <img
+      title="item.create.display_board"
+      alt="item.create.display_board"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/doc/resources/assets/create/textures/block/display_board.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >Modifying Displays<a
+    href="#table-of-contents"
+    class="permalink small"
+    title="Jump to top"
+  ><i class="bi bi-box-arrow-up"></i></a><a
+    href="#interop/scroggling/scroggling_display_modification"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h3>
+  <h4 class="spotlight-title page-header">Reading Nixie Tubes</h4>
+  <div class="spotlight">
+    <img
+      alt="Spotlight inventory slot"
+      src="https://raw.githubusercontent.com/hexdoc-dev/hexdoc/e37c5d449995dd1f84b43079b91dfcca78a6fdde/src/hexdoc/_export/resources/assets/hexdoc/textures/gui/spotlight.png"
+    >
+    <img
+      title="item.create.nixie_tube"
+      alt="item.create.nixie_tube"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/doc/resources/assets/create/textures/block/nixie_tube.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >
+  </div>
+      <p>Nixie tubes can be read using <a href="https://ioticblocks.hexxy.media/v/1.0.2+1.20.1/1.1/en_us#patterns/readwrite_blocks@hexcasting:read/entity">Chronicler&#39;s Purification</a>. Returns a single <a href="https://moreiotas.hexxy.media/v/0.1.2/1.0/en_us#patterns/strings">string</a>.</p>
+<br />
+  <h4 class="spotlight-title page-header">Writing Nixie Tubes</h4>
+  <div class="spotlight">
+    <img
+      alt="Spotlight inventory slot"
+      src="https://raw.githubusercontent.com/hexdoc-dev/hexdoc/e37c5d449995dd1f84b43079b91dfcca78a6fdde/src/hexdoc/_export/resources/assets/hexdoc/textures/gui/spotlight.png"
+    >
+    <img
+      title="item.create.nixie_tube"
+      alt="item.create.nixie_tube"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/doc/resources/assets/create/textures/block/nixie_tube.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >
+  </div>
+      <p>Nixie tubes can be written to using <a href="https://ioticblocks.hexxy.media/v/1.0.2+1.20.1/1.1/en_us#patterns/readwrite_blocks@hexcasting:write/entity">Chronicler&#39;s Gambit</a>. Will accept any iota.</p>
+<br />
+  <h4 class="spotlight-title page-header">Reading Display Boards</h4>
+  <div class="spotlight">
+    <img
+      alt="Spotlight inventory slot"
+      src="https://raw.githubusercontent.com/hexdoc-dev/hexdoc/e37c5d449995dd1f84b43079b91dfcca78a6fdde/src/hexdoc/_export/resources/assets/hexdoc/textures/gui/spotlight.png"
+    >
+    <img
+      title="item.create.display_board"
+      alt="item.create.display_board"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/doc/resources/assets/create/textures/block/display_board.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >
+  </div>
+      <p>Nixie tubes can be read using <a href="https://ioticblocks.hexxy.media/v/1.0.2+1.20.1/1.1/en_us#patterns/readwrite_blocks@hexcasting:read/entity">Chronicler&#39;s Purification</a>. Returns a list of <a href="https://moreiotas.hexxy.media/v/0.1.2/1.0/en_us#patterns/strings">strings</a>.</p>
+<br />
+  <h4 class="spotlight-title page-header">Writing Display Boards</h4>
+  <div class="spotlight">
+    <img
+      alt="Spotlight inventory slot"
+      src="https://raw.githubusercontent.com/hexdoc-dev/hexdoc/e37c5d449995dd1f84b43079b91dfcca78a6fdde/src/hexdoc/_export/resources/assets/hexdoc/textures/gui/spotlight.png"
+    >
+    <img
+      title="item.create.display_board"
+      alt="item.create.display_board"
+      src="https://raw.githubusercontent.com/MEEPofFaith/scroggling/914ef7ae43a9dc6298ce7915faa151994dee972e/doc/resources/assets/create/textures/block/display_board.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >
+  </div>
+      <p>Display boards can be written to using <a href="https://ioticblocks.hexxy.media/v/1.0.2+1.20.1/1.1/en_us#patterns/readwrite_blocks@hexcasting:write/entity">Chronicler&#39;s Gambit</a>. Will accept a list of iotas, corresponding to each row of the board.</p>
+<br />
+</div>
+</section>
+  </main>
+</div>
+      <footer class="footer">
+        <div class="container text-muted">
+          <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p><p>Minecraft content and materials are the intellectual property of their respective owners.</p><p>Made with ❤️ using <a href="https://pypi.org/project/hexdoc/" target="_blank">hexdoc</a>.</p>
+        </div>
+      </footer>
+  </body>
+</html>
