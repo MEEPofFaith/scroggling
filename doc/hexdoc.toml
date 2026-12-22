@@ -16,8 +16,8 @@ export_dir = "src/hexdoc_scroggling/_export/generated"
 [template]
 icon = "{$_project.src}/main/resources/assets/scroggling/icon.png"
 include = [
-    "scroggling",
     "hexcasting",
+    "scroggling",
     "hexdoc"
 ]
 
