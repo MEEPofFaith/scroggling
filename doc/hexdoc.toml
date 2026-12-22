@@ -41,9 +41,9 @@ regex = "{^_pattern_regex}"
 "scroggling:staff_wrench/cog" = { texture = "scroggling:textures/item/staff_wrench.png" }
 "scroggling:staff_wrench/head" = { texture = "scroggling:textures/item/staff_wrench.png" }
 "create:wrench" = { texture = "create:textures/item/wrench.png" }
-"create:display_board" = { texture = "create:textures/block/display_board.png" }
-"create:display_link" = { texture = "create:textures/block/display_link.png" }
-"create:nixie_tube" = { texture = "create:textures/block/nixie_tube.png" }
+"create:display_board" = { texture = "create:textures/item/display_board.png" }
+"create:display_link" = { texture = "create:textures/item/display_link.png" }
+"create:nixie_tube" = { texture = "create:textures/item/nixie_tube.png" }
 
 # source paths
 

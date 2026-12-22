@@ -1,3 +1,3 @@
-Images rendered using assets from https://github.com/Fabricators-of-Create/Create/tree/mc1.20.1/fabric/dev
+Taken directly from https://github.com/Fabricators-of-Create/Create/tree/mc1.20.1/fabric/dev with permission.
 
 https://discord.com/channels/620934202875183104/706162751642533909/1584776757712654468
