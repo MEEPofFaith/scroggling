@@ -1,32 +1,41 @@
-# Create Fabric Addon Template
+# Scroggling
 
-This template mod comes pre-configured for developing an addon mod for Create on Fabric.
+![Icon](src/main/resources/assets/scroggling/icon.png)
+<a target="_blank" href="https://meepoffaith.github.io/scroggling"><img src="https://github.com/SamsTheNerd/HexGloop/blob/73ea39b3becd/externalassets/hexdoc-badgecozy.svg?raw=true" alt="A badge for hexdoc in the style of Devins Badges" width=225></a>
+<a target="_blank" href="https://addons.hexxy.media" height=75><img src="https://github.com/SamsTheNerd/HexGloop/blob/73ea39b3becd/externalassets/addon-badge-cozy.svg?raw=true" alt="A badge for addons.hexxy.media in the style of Devins Badges" width=200></a>
+
+Compatabilities between Hex Casting and Create.
+
+Modrinth Page: https://modrinth.com/mod/scroggling
+
+## Hexgineering Equipment
+- Hexgineer's goggles are a fusion of the engineer's goggles and the scrying lens. Provides the info display of both, so you don't need to swap between them constantly.
+- The hexgineer's wrench is the fusion of a wrench and a staff.
+
+## Display Relays
+A conjured display relay allows for attaching more display links to a single block. Display links placed on a display relay will instead read from the relay's target block.
+
+## Displaying Impeti
+Display links can now read data from impeti!
+- Current media
+- Displayed message
+- Current stack
 
 
-## Setup
+## More Compatability
 
-This template is an extension of the base [Fabric Example Mod](https://github.com/FabricMC/fabric-example-mod).
-Setup is mostly the same.
+<details>
+<summary>Iotic Blocks Compat</summary>
 
-Additionally, set `recipe_viewer` in [gradle.properties](gradle.properties). Remember to remove unused
-example code. Make sure versions are up-to-date.
+Blocks that can be read using Chronicler's Purification can now also be read by display links.
 
-When you publish your mod, you should use jars provided by GitHub Actions. These jars will be built in a predictable
-environment and will have build number metadata.
+Nixie tubes and display boards can now be written to using Chronicler's Gambit.
 
-## Features
-- Access to Create and all of its dependencies
-- Mojang Mappings base, with Parchment providing Javadoc and parameters
-- Automatic build workflow with GitHub Actions
-- Developer QOL: Mod Menu, recipe viewers
+<details>
+<summary>+ MoreIotas</summary>
 
-## Other Templates
-- [Multi-loader template](https://github.com/Fabricators-of-Create/create-multiloader-addon-template)
-- [Forge-only template](https://github.com/kotakotik22/CreateAddonTemplate)
+Nixie tubes and display boards can now be read from using Chronicler's Purification.
 
-## Help
-Questions? Join us in the #devchat channel of the [Create Discord](https://discord.com/invite/hmaD7Se).
+</details>
 
-## License
-
-This template is available under the CC0 license. Feel free to do as you wish with it.
+</details>
